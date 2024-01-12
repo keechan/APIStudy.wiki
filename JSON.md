@@ -15,7 +15,7 @@
     		<version>1.1.1</version>
 		</dependency>
 
-
+*Controller 추가
 package com.jungbo.view;
 
 import java.io.BufferedReader;
